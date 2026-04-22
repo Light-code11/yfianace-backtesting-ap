@@ -23,7 +23,7 @@ lxml>=4.9.0
 peewee>=3.16.0
 platformdirs>=3.10.0
 websockets>=11.0.0
-protobuf>=4.24.0
+protobuf>=7.34.1
 
 # Environment
 python-dotenv>=1.0.0
