@@ -37,7 +37,7 @@ pandas-ta-openbb>=0.4.22  # 130+ technical indicators (OpenBB fork, Python 3.10 
 vectorbt>=0.25.0  # 100x faster vectorized backtesting
 
 # Visualization & Frontend
-streamlit>=1.28.0
+streamlit>=1.56.0
 plotly>=5.17.0
 
 # API client
