@@ -38,7 +38,7 @@ vectorbt>=0.25.0  # 100x faster vectorized backtesting
 
 # Visualization & Frontend
 streamlit>=1.28.0
-plotly>=5.17.0
+plotly>=6.7.0
 
 # API client
 requests>=2.31.0
